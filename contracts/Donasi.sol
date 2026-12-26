@@ -3,8 +3,8 @@ pragma solidity ^0.8.20;
 
 contract Donasi {
     address public penyelenggara = msg.sender;
-    uint256 public target = 10 ether;
-    uint256 public batasWaktu = block.timestamp + 3 minutes;
+    uint256 public immutable target = 0.02 ether;
+    uint256 public immutable batasWaktu = block.timestamp + 30 minutes;
     uint256 public terkumpul;
 
     // Buku catatan: alamat siapa menyumbang berapa
